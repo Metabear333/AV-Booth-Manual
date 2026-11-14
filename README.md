@@ -1,7 +1,7 @@
 # Sunday Service — AV Setup SOP
 
-> **Who:** PC Operator
-> **When:** ~90 min before service
+> **Who:** A/V Team Lead
+> **When:** Between 9:55 A.M. - 10:00 A.M.
 > **Total estimated time:** ~25–30 min
 
 ---
@@ -38,10 +38,10 @@
 |---|------|------|
 | 1 | Mic Receivers | Signal strength / audio info from live mics |
 | 2 | Sound Board | Main audio control (covered later in this guide) |
-| 3 | Big Knob + Headphones | Secondary monitoring for livestream audio |
+| 3 | Big Knob + Headphones | Secondary monitoring for Front of House audio and livestream audio |
 | 4 | **PC 1** — Slides / Music / Presentations | Wired keyboard, wireless mouse |
 | 5 | Crestron | Projection system control |
-| 6 | **PC 2** — "Screens PC" | Livestream setup via Chrome; doubles as Confidence Monitor (remote via Splashtop) |
+| 6 | **PC 2** — "Screens PC" | Livestream setup via Chrome; doubles as Confidence Monitor |
 | 7 | **PC 3** — Stream PC | Records/encodes via vMix → YouTube + Facebook; uploads to SharePoint |
 | 8 | Tablet 1 (iPad) | Sound Board control via M32 app (on Church Wi-Fi) |
 | 9 | Light Board | |
@@ -166,5 +166,5 @@ Once rehearsal is done, play music for arriving congregants:
 |------|------------|
 | OOS | Order of Service — master document for the day |
 | SG-1 | Preconfigured vMix setting for Unity North Atlanta slides |
-| Screens PC | PC 2's name when remote-connected via Splashtop (doubles as Confidence Monitor) |
+| Screens PC | PC 2's name when remote-connected via Splashtop |
 | Green Box | ADJ Link scene that arms the house lights (glows when active) |   
