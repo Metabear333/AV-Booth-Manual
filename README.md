@@ -311,4 +311,4 @@ Once rehearsal is done, play music for arriving congregants:
 | **Internet Drop (PC 3)** | Continue **Local Recording**. Do NOT stop production. Resume streaming immediately when connection is restored. |
 | **Audio Failure** | PC 1 should have a **backup audio source** (e.g., direct line from the Sound Board) ready to switch to if primary playback fails. The **Audio Engineer** handles instructions from here. |
 
-> ⚠️ **Golden Rule:** Keep the show going. The audience never knows what almost happened.   
+> ⚠️ **Golden Rule:** Keep the show going. The audience never knows what never happened.   
