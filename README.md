@@ -168,3 +168,147 @@ Once rehearsal is done, play music for arriving congregants:
 | SG-1 | Preconfigured vMix setting for Unity North Atlanta slides |
 | Screens PC | PC 2's name when remote-connected via Splashtop |
 | Green Box | ADJ Link scene that arms the house lights (glows when active) |   
+
+## 5. Phase 3: Live Streaming & Moderation
+
+---
+
+### 5.1 Go-Live Sequence (11:10 AM)
+
+> ⚠️ **Pre-check:** Confirm the **PC 1 Operator** has silenced the pre-service music before starting the stream. No copyright strikes.
+
+| Order | PC | Action |
+|-------|----|--------|
+| 1 | PC 3 | Press **5** on the Stream Deck → stream audience sees Announcements + first slide in Lyrics/Announcements deck. |
+| 2 | PC 3 | Click **Start Streaming and Recording** in vMix. |
+| 3 | PC 2 | Confirm receipt of signal on **YouTube** and **Facebook**. Hit **Go Live** for YouTube. Facebook goes live once it receives signal — double-check. |
+| 4 | PC 1 | Display **Title Slide Thumbnail** on projectors. Ensure **Countdown** video is advanced to match the Title Thumbnail background, counter at **5:00**. |
+| 5 | PC 1 | **Fade to Countdown Video.** |
+
+> ⚠️ **Critical:** The band does not know when to begin — the only clock that matters is yours (on the PC). Get their attention, but don't get too consumed with it. Ready or not, we're LIVE. If they're not paying attention, they will once they see the Countdown.
+
+---
+
+### 5.2 During Service — General Operations
+
+#### Camera Control (PC 3)
+
+- Use buttons **1–4** on the Sony joystick to switch which camera you're controlling.
+- **Far-right screen** shows camera inputs:
+  - **Red Square** = Live
+  - **Green Square** = Preview
+- **Goal:** Keep the action on screen. Spread cameras so you're covered if something shifts.
+
+| Camera | Default Position | Use |
+|--------|-----------------|-----|
+| 1 | Centered on Podium — Close-up | Close-ups (singer, speaker, prayer) |
+| 2 | Centered down the aisle — Mid to Wide | Wide shots, PnP framing |
+| 3 | Mid-range, Stage Left (our right) | Stage Left coverage, audience sweeps |
+| 4 | Mid-range, Stage Right (our left) | Band, wide stage coverage, "main" performance cam |
+
+> 💡 **Rule of thumb:** Wide → Stage → Congregation → Close-up, based on the run-of-show.
+
+#### Audio / Slides (PC 1)
+
+- Advance slides in sync with speakers and singers.
+- Use the **preview input** to peek ahead. If you don't know what's coming, click your duplicate input slide deck and scroll through it.
+- The audience doesn't know about anything going wrong in the back of house. **Keep the illusion going.**
+
+#### Moderation (PC 2)
+
+- [ ] Hide/delete spam or inappropriate comments **immediately**.
+- [ ] Pin important announcements (e.g., "Welcome," "Connection Info").
+- [ ] Alert the team if the **stream health indicator** turns red or if viewers report audio dropouts.
+
+---
+
+### 5.3 Run-of-Show — First Song Through Meditation
+
+#### Countdown → Title Slide → First Song
+
+| Step | PC | Action |
+|------|----|--------|
+| 1 | PC 1 | When Countdown is almost done, **fade to Title Slide**. |
+| 2 | PC 3 | Switch from **Input 5 → Camera 4** (band). They play through the Countdown. Flash their **lower-third**. Finish the song without feeling rushed. |
+| 3 | PC 3 | Get a **wide shot** of the band + Danielle or Richard walking up to welcome the congregation. *Stay wide until things settle, then zoom in.* |
+| 4 | PC 1 | **Cover Slide 1** should be up. (General design slide — looks nice when there's nothing else to show.) |
+| 5 | PC 1 | **Prep decks for first performance:**
+  - Title of the song goes up first.
+  - Keep Cover Slide **overlaid** → cut Title Song Slide over. *(Nothing changes for the audience.)*
+  - Find the **2nd instance** of Lyrics/Announcements → click once to send to **preview**.
+  - Advance preview until the **first page of lyrics** is up. |
+| 6 | PC 1 | When the prayer is finished and the song is announced → **undo Overlay 1** (reveals song title). Band plays → **FADE to first page of lyrics**. Follow along. |
+| 7 | PC 1 | When you have time, use **preview** to find what page the song ends on. You'll know when to put the Cover Slide back up. |
+| 8 | PC 3 | First shot: **band**. Then mid-shot Stage Right / Stage Center. Then close-ups on whoever is giving the prayer. |
+| 9 | PC 3 | Prep **Camera 4** and **1 or 2** for the singer (usually appears Stage Left near the band). |
+
+#### Picture-in-Picture (PnP) — Lyrics on Stream
+
+- **Stream Deck:** 4 buttons near the top, 2 per PnP instance.
+  - Left button = **Preview**
+  - Right button = **Live**
+  - Pre-configured to show **Input 5** (vMix output). *It works — don't overthink it.*
+- **Framing goal:** Lyrics appear to the **right of the singer**.
+  - Try to get: clear shot, everything centered, or singer to one side (Cam 2 or 4) + close-up of singer (Cam 1).
+  - Towards the end: wide shot with audience.
+- **Drop PnP** when the song concludes — preferably **before** the Cover Slide.
+
+> 💡 If the shot is good and you can see everything including lyrics, that's a win. But try very hard to make it clean.
+
+#### Announcements (Danielle)
+
+| Step | PC | Action |
+|------|----|--------|
+| 1 | PC 3 | Get a **center-stage shot** with Danielle (usually at the podium). Slightly off-center — her announcements (PnP Input 2) will go right next to her. |
+| 2 | PC 1 | Overlay **Cover Slide** → advance Lyrics/Announcements to **Prayer Chaplain slide** → **FADE** over → cancel overlay when Danielle/Rev. Richard starts talking about prayer chaplains. |
+
+#### Prayer Chaplains (Camera Moment #1)
+
+- **PC 3:** Move **Camera 3** to Stage Left (over by the piano). Our chaplain should be sitting in a chair there.
+- Get a **mid-range shot** that looks good with PnP.
+- **Switch/AUTO** from Danielle → prayer chaplain → back to Danielle after a few moments.
+
+#### Audience Sweep (Camera Moment #2)
+
+- **Primarily Camera 3.**
+- Sometimes we get it, sometimes we don't. Sometimes we elect **not** to (low attendance Sunday → don't show a half-empty sanctuary).
+- When done: **AUTO back to Danielle**. Keep a camera **wide facing the stage** — either Richard or another singer will come up to sing us into **Meditation**. *(Keep your eyes on the OOS.)*
+
+> 💡 Danielle tells us when to **dim the lights** and bring them back during service.
+
+---
+
+### 5.4 Guest Performance (Post-Meditation)
+
+> The band comes straight out of meditation ready to play.
+
+#### PC 1
+
+- Have **Cover Slide / Meditation slide** on **1st Overlay** → safely preload the Title Slide while lyrics are on preview.
+- When the band starts playing → **Cover Slide comes down** → Title for the song is revealed.
+- Commence with first page of song lyrics. **Fade in** and follow along.
+- Towards the end: have **preview** on the **Title of Today's Talk**.
+- At the end of lyrics: post up **Cover Slide** → when appropriate, reveal the **Talk Title Slide**.
+  - *Sometimes Richard wants it up immediately. Sometimes he waits. Figure this out before service.*
+
+#### PC 3 — Camera Work for Performances
+
+| Camera | Role |
+|--------|------|
+| 4 | **Main** — shows most pertinent people in one scene |
+| 1 & 2 | Close-ups (singer **and** band) |
+| 3 | Wide shot of the other side of stage (covers center + Stage Left in case Richard stands up) |
+
+- **Lower-thirds:** Have them ready for band + performers. Throw them up **before** the singer starts.
+- **No PnP lyrics for "Performances."** Lyrics are strictly for **congregationals** (songs the Reverend asks the audience to sing — they tend to be easy).
+
+---
+
+### 5.5 Handling Issues
+
+| Issue | Response |
+|-------|----------|
+| **Internet Drop (PC 3)** | Continue **Local Recording**. Do NOT stop production. Resume streaming immediately when connection is restored. |
+| **Audio Failure** | PC 1 should have a **backup audio source** (e.g., direct line from the Sound Board) ready to switch to if primary playback fails. The **Audio Engineer** handles instructions from here. |
+
+> ⚠️ **Golden Rule:** Keep the show going. The audience never knows what almost happened.   
