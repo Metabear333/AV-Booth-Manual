@@ -185,7 +185,7 @@ Once rehearsal is done, play music for arriving congregants:
 | 4 | PC 1 | Display **Title Slide Thumbnail** on projectors. Ensure **Countdown** video is advanced to match the Title Thumbnail background, counter at **5:00**. |
 | 5 | PC 1 | **Fade to Countdown Video.** |
 
-> ⚠️ **Critical:** The band does not know when to begin — the only clock that matters is yours (on the PC). Get their attention, but don't get too consumed with it. Ready or not, we're LIVE. If they're not paying attention, they will once they see the Countdown.
+> ⚠️ **Critical:** The band does not know exactly when to begin — the only clock that matters is yours (on the PC). Get their attention, but don't get too consumed with it. Ready or not, we're going LIVE @ 11:10 A.M.. If they're not paying attention, they will once they see the Countdown.
 
 ---
 
