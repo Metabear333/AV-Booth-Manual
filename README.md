@@ -237,6 +237,7 @@ Once rehearsal is done, play music for arriving congregants:
   - Keep Cover Slide **overlaid** → cut Title Song Slide over. *(Nothing changes for the audience.)*
   - Find the **2nd instance** of Lyrics/Announcements → click once to send to **preview**.
   - Advance preview until the **first page of lyrics** is up.
+    
 | Step | PC | Action |
 |------|----|--------|
 | 6 | PC 1 | When the prayer is finished and the song is announced → **undo Overlay 1** (reveals song title). Band plays → **FADE to first page of lyrics**. Follow along. |
