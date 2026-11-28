@@ -1,5 +1,10 @@
-# Sunday Service — AV Setup SOP
+# Sunday Service — AV Setup Standard Operating Procedure (SOP)
 
+> ⚠️ **Golden Rule:** Keep the show going. Most of the time, the audience never knows what never happened. But do keep a log of incidences and report to Danielle or the Stage Manager just to keep them in the loop as they do review our streams periodically.
+
+**It's okay if things don't go as planned. It's NOT okay to keep quiet about it.**
+
+ 
 > **Who:** A/V Team Lead
 > **When:** Between 9:55 A.M. - 10:00 A.M.
 > **Total estimated time:** ~25–30 min
@@ -12,8 +17,8 @@
 
 | # | Item | Notes |
 |---|------|-------|
-| 1 | TV Remote | |
-| 2 | Microphone Charging Station | |
+| 1 | TV Remote | Goes to the Large monitor on the Backwall. You must go downstairs to turn it on. |
+| 2 | Microphone Charging Station | Charges all the wireless mics |
 | 3 | Wall Power Outlet | |
 | 4a | **Panel 1** — Light Switch (top) / Audio Rack Power (bottom) | Back wall, right side. Switches closest to the back office door. |
 | 4b | **Panel 2** — Smart Power Switches #1 & #2 | Other halves connected to power strips under the desk. **#1** = Sound Board. **#2** = PC Monitors, Light Board, Camera Controller. |
@@ -44,10 +49,11 @@
 | 6 | **PC 2** — "Screens PC" | Livestream setup via Chrome; doubles as Confidence Monitor |
 | 7 | **PC 3** — Stream PC | Records/encodes via vMix → YouTube + Facebook; uploads to SharePoint |
 | 8 | Tablet 1 (iPad) | Sound Board control via M32 app (on Church Wi-Fi) |
-| 9 | Light Board | |
-| 10 | Tablet 2 (iPad) | Light Board control via ADJ Link app |
+| 9 | Light Board | Controls Lights for FOH |
+| 10 | Tablet 2 (iPad) | Light Board control via ADJ Link app (on Church Wi-Fi) |
 
 ### Steps (~5–10 min)
+> ⚠️ **Critical:** If you need credentials, Speak with your A/V Team Lead 
 
 1. Tap **Crestron** once → screen turns on.
 2. Tap **Crestron** a second time → confirms full projection system.
@@ -95,7 +101,7 @@ Grab a copy of the OOS and take the TV remote downstairs.
 ### While on the floor
 
 - **Talk to Danielle** (Stage Manager / Worship Leader).
-  - She'll give you last-minute OOS changes and any other concerns.
+  - She'll give you last-minute OOS changes and hash out any other concerns.
 
 > 💡 **Soft Task:** Greet the Reverend if you see him/her walking by. Greet everyone you pass. It lets people know you're there and available. This is a community — people like a friendly face.
 
@@ -106,12 +112,12 @@ Grab a copy of the OOS and take the TV remote downstairs.
 ### PC 1 Checklist
 
 - [ ] Populate vMix with all media for the service.
-- [ ] Resize today's Thumbnail (via Photos) → save to Network Drive.
+- [ ] Resize today's Thumbnail (via Photos) to jpeg → save to Network Drive.
 - [ ] Configure all presentation elements in vMix with the **"SG-1"** preconfigured setting.
-- [ ] **Rehearsal:** Follow along with singers through Lyrics/Announcements slide decks.
+- [ ] **Rehearsal:** Follow along with singers through Lyrics/Announcements slide decks. (Helps you get the rhythm right).
 - [ ] Go through Talk Slides with the presenter (if they have slides).
 - [ ] Note and correct any slide errors in PowerPoint → repopulate in vMix.
-- [ ] Delete old slides that contain errors.
+- [ ] Delete old slide decks that contain errors.
 - [ ] Reconfigure new slides with **"SG-1"** setting.
 
 ### Post-Rehearsal (Music + Announcements)
@@ -119,21 +125,24 @@ Grab a copy of the OOS and take the TV remote downstairs.
 Once rehearsal is done, play music for arriving congregants:
 
 1. Chrome → YouTube → private playlist **"DO NOT DELETE Music for UNA"** (play anything from it).
-2. Begin **Announcement Video** while music plays.
+2. Fade **Announcement Video** to the LIVE window while music plays. 
 
 > ⚠️ **Copyright:** On **PC 3**, turn the vMix master volume all the way **down**. This music will be copyright-struck if heard through the livestream. Bring it back up when you go Live.
 
 ### PC 2 Checklist
 
 - [ ] Configure livestreams on **YouTube** and **Facebook** via Chrome.
+- [ ] *If you have lyrics that need to be on the confidence monitor, but not displayed for the audience: Simply Open Photoshop on this PC and open the slideshow with the lyrics in them (You can transfer them through the Network Drive), and start Presentation View. On *Crestron* Go to the Inputs and tap Input 2 and then tap Monitor. The lyrics will appear on the confidence monitor which you can check with Camera 3. Click through them like you normally would.*
 
 ### PC 3 Checklist
 
+- [ ] Bring House Lights up.
 - [ ] Open **vMix** and **OBS**.
 - [ ] Ensure OBS opens with vMix by default (required for PC 1's output to appear in vMix as PC 3's main output to YouTube/Facebook).
 - [ ] Reset audio inputs in vMix → Stream Audio Monitoring to the Sound Board.
 - [ ] Open **Plugins** (accessed through Master Volume settings in vMix).
 - [ ] Configure camera settings:
+      
 
 | Camera | Position |
 |--------|----------|
@@ -167,7 +176,7 @@ Once rehearsal is done, play music for arriving congregants:
 | OOS | Order of Service — master document for the day |
 | SG-1 | Preconfigured vMix setting for Unity North Atlanta slides |
 | Screens PC | PC 2's name when remote-connected via Splashtop |
-| Green Box | ADJ Link scene that arms the house lights (glows when active) |   
+| Green Box | ADJ Link scene that arms the house lights (glows when active) | 
 
 ## 5. Phase 3: Live Streaming & Moderation
 
@@ -185,7 +194,7 @@ Once rehearsal is done, play music for arriving congregants:
 | 4 | PC 1 | Display **Title Slide Thumbnail** on projectors. Ensure **Countdown** video is advanced to match the Title Thumbnail background, counter at **5:00**. |
 | 5 | PC 1 | **Fade to Countdown Video.** |
 
-> ⚠️ **Critical:** The band does not know exactly when to begin — the only clock that matters is yours (on the PC). Get their attention, but don't get too consumed with it. Ready or not, we're going LIVE @ 11:10 A.M.. If they're not paying attention, they will once they see the Countdown.
+> ⚠️ **Critical:** The band waits on the countdown to begin playing — the only clock that matters is yours (on the PC). Get their attention, but don't get too consumed with it. Ready or not, we're going LIVE @ 11:10 A.M.. If they're not paying attention, they will once they see the Countdown.
 
 ---
 
@@ -196,12 +205,12 @@ Once rehearsal is done, play music for arriving congregants:
 - Use buttons **1–4** on the Sony joystick to switch which camera you're controlling.
 - **Far-right screen** shows camera inputs:
   - **Red Square** = Live
-  - **Green Square** = Preview
+  - **Green/Yellow Square** = Preview
 - **Goal:** Keep the action on screen. Spread cameras so you're covered if something shifts.
 
 | Camera | Default Position | Use |
 |--------|-----------------|-----|
-| 1 | Centered on Podium — Close-up | Close-ups (singer, speaker, prayer) |
+| 1 | Centered on Podium — Close-up | Close-ups (singer, speaker, prayer) Can not go Bel |
 | 2 | Centered down the aisle — Mid to Wide | Wide shots, PnP framing |
 | 3 | Mid-range, Stage Left (our right) | Stage Left coverage, audience sweeps |
 | 4 | Mid-range, Stage Right (our left) | Band, wide stage coverage, "main" performance cam |
@@ -277,7 +286,7 @@ Once rehearsal is done, play music for arriving congregants:
 - Sometimes we get it, sometimes we don't. Sometimes we elect **not** to (low attendance Sunday → don't show a half-empty sanctuary).
 - When done: **AUTO back to Danielle**. Keep a camera **wide facing the stage** — either Richard or another singer will come up to sing us into **Meditation**. *(Keep your eyes on the OOS.)*
 
-> 💡 Danielle tells us when to **dim the lights** and bring them back during service.
+> 💡 Either Danielle or Rev. Richard will tell us when to **dim the lights** and bring them back during service. 
 
 ---
 
@@ -285,33 +294,79 @@ Once rehearsal is done, play music for arriving congregants:
 
 > The band comes straight out of meditation ready to play.
 
-#### PC 1
-
-- Have **Cover Slide / Meditation slide** on **1st Overlay** → safely preload the Title Slide while lyrics are on preview.
-- When the band starts playing → **Cover Slide comes down** → Title for the song is revealed.
-- Commence with first page of song lyrics. **Fade in** and follow along.
-- Towards the end: have **preview** on the **Title of Today's Talk**.
-- At the end of lyrics: post up **Cover Slide** → when appropriate, reveal the **Talk Title Slide**.
-  - *Sometimes Richard wants it up immediately. Sometimes he waits. Figure this out before service.*
-
 #### PC 3 — Camera Work for Performances
 
 | Camera | Role |
 |--------|------|
 | 4 | **Main** — shows most pertinent people in one scene |
 | 1 & 2 | Close-ups (singer **and** band) |
-| 3 | Wide shot of the other side of stage (covers center + Stage Left in case Richard stands up) |
+| 3 | Wide shot of the other side of stage (covers center + Stage Left in case Richard stands up to talk) |
 
 - **Lower-thirds:** Have them ready for band + performers. Throw them up **before** the singer starts.
 - **No PnP lyrics for "Performances."** Lyrics are strictly for **congregationals** (songs the Reverend asks the audience to sing — they tend to be easy).
 
+#### PC 1
+
+- Have **Cover Slide / Meditation slide** on **1st Overlay** → safely preload the Title Slide by CUTting over to LIVE (Again, Nothing changes for the audience yet).
+- When the band starts playing → **Cover Slide overaly comes down** → Title for the song is revealed.
+- Commence with first page of song lyrics. **FADE over to LIVE** and follow along.
+- Towards the end: have **preview** on the **Title of Today's Talk**.
+- At the end of lyrics: you can overlay or post up **Cover Slide** → when appropriate, reveal the **Talk Title Slide**.
+  - *Sometimes Richard wants it up immediately. Sometimes he waits. It's recommended that you figure this out before service with him.*
+
+
+
 ---
 
-### 5.5 Handling Issues
+### 5.5 The Reverend Speaks The Good Word
+
+PC 3 - Camera Work for the Revs Talk: *It's a game of Whack-A-Mole* 
+
+| Camera | Position | Goal |
+|--------|----------|------|   
+| 1 | Podium | Centered Close-up of the Reverand. He tends to settle hear to read his notes and stay on track for the message. |
+| 2 | Podium Mid | A backed away shot to catch quick moments during the talk when he's not quite center. You can move this camera to the right or left of the podium, but keep one camera centered on podium as that's where he always returns too. | 
+| 3 | Covers the rest of his range to Stage Right of the Podium | Catch him walking/talking. | 
+| 4 | Covers the rest of his range to Stage Left of the Podium | Catch him walking/talking. |
+| 2,3,4 | Mid to Wide | If he goes down the Stairs, these are the only cameras you can use. | 
+
+**PC 1 - Follow along with his talk notes and Slides
+** Mostly he sticks to the Script, but he's been known to insert a paragraph or two Right before the cue to show the slide. I suggest not holding the mouse during these times, but if you do click and hold FADE, NEXT, or an overlay and he takes forever to cue the slide, You can cancel a mouse click in Vmix by going to a blank space in the window and Right clicking off it. Then release the hold. **
+---
+
+### 6. End of Service / Shutdown
+* The Rev says his thanks and to have a blessed week and the band plays us out. *
+  
+| Step | PC | Action |
+|------|----|--------|
+| 1 | Pc 1 | Put up Title Slide |   
+| 2 | Pc 3 | Hit Input 5 |
+| 3 | PC 1 | Send Countdown Video to Preview. Hit Play to advance to the Countdown. Once the count appears, FADE it over to LIVE. |   
+| 4 | PC 1 | Find the "Rav for Unity" track and make sure it's in Vmix. Once the Band starts winding down, start playing this track. It will last beyond the end of the stream to ensure we have audio playing throughout the end of the countdown/announcements. |
+| 5 | A/V Lead | Take the remote and head downstairs. You're turning off the confidence monitor and switching light control from upstairs to downstairs. Simply raise all faders on the light board on the wall in the Back of the Sanctuary and hit the "ON" button. The lights will flicker, but will remain on. This allows the light board to be turned off without effecting the light in the sanctuary | 
+| 6 | PC 1 | When the Countdown gets close to 3 seconds, go ahead and FADE over the Title Slide. |
+| 7 | PC 3 | FADE audio by dragging the Master Volume MIX down **slowly**. End Live Recording and Streaming by clicking the RED RECORD and STREAM buttons inside Vmix. Hit okay in the corresponding box that pops up confirming your choice to end. |
+| 8 | PC 2 | Confirm that streaming has ended for both YouTube and Facebook. Lock the PC by hitting the Windows key + L |
+| 9 | PC 1 | Pause the music that's playing. Your job has concluded. Press Windows key + L |  
+| 10 | PC 3 | Open File Explorer and Navigate to Vmix Storage. Open Chrome and there should be a Bookmark titled "My Files" It's our SharePoint link. You're to Upload our Local Recordings here. Once finished hit the Windows key + L.  You don't have to stay there for the Upload |
+| 11| A/V Team Lead | Ensure all Ipads are present and screen locked. All PCs are logged out. Hit the Switches behind you. You're just turning off the Soundboard, Amps (In the back office), Monitors, and Light Board. The PCs Stay on perpetually for remoting and for IT to deploy or Rollback whatever they need to during the week. Misty also works on Slides during the week. Ensure Mics are on the charger. Clean up the area of any detridas. The door auto-locks behind you. |
+
+### THE END ###
+### ...or is it??? ###
+
+##  Troubleshooting  ##
+
+---
+### 7 Handling Issues
 
 | Issue | Response |
 |-------|----------|
 | **Internet Drop (PC 3)** | Continue **Local Recording**. Do NOT stop production. Resume streaming immediately when connection is restored. |
 | **Audio Failure** | PC 1 should have a **backup audio source** (e.g., direct line from the Sound Board) ready to switch to if primary playback fails. The **Audio Engineer** handles instructions from here. |
+| **Stream Audio Failure**| PC 3 receives FOH audio from PC 1. Ensure that the Audio Inputs in Vmix are Reset and that the Master Slider for the corresponding outputs are lighting up with signal. Plugins should also be populating with signal. |
+| **PCs are slowing down**| Restart them. |
+| **Power is out for the entire church** | No Power? No Problem! We're going old school!! Record today's service with your phone and tripod. I Keep extras in the Back office. **I'm Kidding we're just off for the day** If that does ever happen the A/V Lead will text you. |
+| **I forgot to hit Record**| Grab a copy of today's service from Youtube or Facebook and download it through YouTube Studio. Transfer it over through the Network folder to PC 3 and uplaod it to SharePoint | 
+| **The Monitors aren't turning on**| Check Cables and make sure the HDMI cable is plugged in snugly, ensure the PCs are powered on. If it's on, but not showing picture check settings and make sure the brightness and contrast are at a viewable configuration | 
 
-> ⚠️ **Golden Rule:** Keep the show going. The audience never knows what never happened.   
+  
