@@ -188,11 +188,11 @@ Once rehearsal is done, play music for arriving congregants:
 
 | Order | PC | Action |
 |-------|----|--------|
-| 1 | PC 3 | Press **5** on the Stream Deck → stream audience sees Announcements + first slide in Lyrics/Announcements deck. |
-| 2 | PC 3 | Click **Start Streaming and Recording** in vMix. |
-| 3 | PC 2 | Confirm receipt of signal on **YouTube** and **Facebook**. Hit **Go Live** for YouTube. Facebook goes live once it receives signal — double-check. |
-| 4 | PC 1 | Display **Title Slide Thumbnail** on projectors. Ensure **Countdown** video is advanced to match the Title Thumbnail background, counter at **5:00**. |
-| 5 | PC 1 | **Fade to Countdown Video.** |
+| 1 | PC  3  | Press **5** on the Stream Deck → stream audience sees Announcements + first slide in Lyrics/Announcements deck. |
+| 2 | PC  3  | Click **Start Streaming and Recording** in vMix. |
+| 3 | PC  2  | Confirm receipt of signal on **YouTube** and **Facebook**. Hit **Go Live** for YouTube. Facebook goes live once it receives signal — double-check. |
+| 4 | PC  1  | Display **Title Slide Thumbnail** on projectors. Ensure **Countdown** video is advanced to match the Title Thumbnail background, counter at **5:00**. |
+| 5 | PC  1  | **Fade to Countdown Video.** |
 
 > ⚠️ **Critical:** The band waits on the countdown to begin playing — the only clock that matters is yours (on the PC). Get their attention, but don't get too consumed with it. Ready or not, we're going LIVE @ 11:10 A.M.. If they're not paying attention, they will once they see the Countdown.
 
@@ -365,8 +365,8 @@ PC 3 - Camera Work for the Revs Talk: *It's a game of Whack-A-Mole*
 | **Audio Failure** | PC 1 should have a **backup audio source** (e.g., direct line from the Sound Board) ready to switch to if primary playback fails. The **Audio Engineer** handles instructions from here. |
 | **Stream Audio Failure**| PC 3 receives FOH audio from PC 1. Ensure that the Audio Inputs in Vmix are Reset and that the Master Slider for the corresponding outputs are lighting up with signal. Plugins should also be populating with signal. |
 | **PCs are slowing down**| Restart them. |
-| **Power is out for the entire church** | No Power? No Problem! We're going old school!! Record today's service with your phone and tripod. I Keep extras in the Back office. **I'm Kidding we're just off for the day** If that does ever happen the A/V Lead will text you. |
-| **I forgot to hit Record**| Grab a copy of today's service from Youtube or Facebook and download it through YouTube Studio. Transfer it over through the Network folder to PC 3 and uplaod it to SharePoint | 
-| **The Monitors aren't turning on**| Check Cables and make sure the HDMI cable is plugged in snugly, ensure the PCs are powered on. If it's on, but not showing picture check settings and make sure the brightness and contrast are at a viewable configuration | 
+| **Power is out for the entire church** | No Power? No Problem! We're going old school!! Record today's service with your phone and tripod. I Keep extras in the Back office. **I'm Kidding we're just off for the day!** If that does ever happen, the A/V Lead will text you. |
+| **I forgot to hit Record**| Grab a copy of today's service from Youtube or Facebook and download it through YouTube Studio. Transfer it over through the Network folder to PC 3 and upload it to SharePoint. | 
+| **The Monitors aren't turning on**| Check Cables and make sure the HDMI cable is plugged in snugly, ensure the PCs are powered on. If it's on, but not showing picture check settings and make sure the brightness and contrast are at a viewable configuration. | 
 
   
