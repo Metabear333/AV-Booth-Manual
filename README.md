@@ -132,7 +132,7 @@ Once rehearsal is done, play music for arriving congregants:
 ### PC 2 Checklist
 
 - [ ] Configure livestreams on **YouTube** and **Facebook** via Chrome.
-- [ ] *If you have lyrics that need to be on the confidence monitor, but not displayed for the audience: Simply Open Photoshop on this PC and open the slideshow with the lyrics in them (You can transfer them through the Network Drive), and start Presentation View. On *Crestron* Go to the Inputs and tap Input 2 and then tap Monitor. The lyrics will appear on the confidence monitor which you can check with Camera 3. Click through them like you normally would.*
+- [ ] *If you have lyrics that need to be on the confidence monitor, but not displayed for the audience: Simply Open PowerPoint on this PC and open the slideshow with the lyrics in them (You can transfer them through the Network Drive), and start Presentation View. On *Crestron* Go to the Inputs and tap Input 2 and then tap Monitor. The lyrics will appear on the confidence monitor which you can check with Camera 3. Click through them like you normally would. You will temporarily lose your view of teh Livestreams but they are still there and running.*
 
 ### PC 3 Checklist
 
@@ -141,7 +141,7 @@ Once rehearsal is done, play music for arriving congregants:
 - [ ] Ensure OBS opens with vMix by default (required for PC 1's output to appear in vMix as PC 3's main output to YouTube/Facebook).
 - [ ] Reset audio inputs in vMix → Stream Audio Monitoring to the Sound Board.
 - [ ] Open **Plugins** (accessed through Master Volume settings in vMix).
-- [ ] Configure camera settings:
+- [ ] Configure camera settings: Hit the Menu button on the Camera Controls board. A menu will pop up: (I will populate this when I have time) 
       
 
 | Camera | Position |
