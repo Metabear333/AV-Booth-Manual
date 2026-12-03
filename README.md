@@ -366,7 +366,8 @@ PC 3 - Camera Work for the Revs Talk: *It's a game of Whack-A-Mole*
 | **Stream Audio Failure**| PC 3 receives FOH audio from PC 1. Ensure that the Audio Inputs in Vmix are Reset and that the Master Slider for the corresponding outputs are lighting up with signal. Plugins should also be populating with signal. |
 | **PCs are slowing down**| Restart them. |
 | **Power is out for the entire church** | No Power? No Problem! We're going old school!! Record today's service with your phone and tripod. I Keep extras in the Back office. **I'm Kidding we're just off for the day!** If that does ever happen, the A/V Lead will text you. |
-| **I forgot to hit Record**| Grab a copy of today's service from Youtube or Facebook and download it through YouTube Studio. Transfer it over through the Network folder to PC 3 and upload it to SharePoint. | 
-| **The Monitors aren't turning on**| Check Cables and make sure the HDMI cable is plugged in snugly, ensure the PCs are powered on. If it's on, but not showing picture check settings and make sure the brightness and contrast are at a viewable configuration. | 
+| **I forgot to hit Record**| Grab a copy of today's service from Youtube or Facebook and download it. Transfer it over through the Network folder to PC 3 and upload it to SharePoint. | 
+| **The Monitors aren't turning on**| Check Cables and make sure the HDMI cable is plugged in snugly, ensure the PCs are powered on. If it's on, but not showing picture check the settings on the actual monitors and make sure the brightness and contrast are at a viewable configuration. |
+|**I/O Error when Streaming**| Check to make sure that Persistent Stream Key is on for Youtube and Facebook on their respective pages. If you've confirmed that they are using the Same stream key, but the stream isn't live, Hit the RED Streaming button in Vmix to stop the stream. Then give it a few minutes and try again. If the same error pops up, restart the Stream PC and try to re-establish stream once you've logged in to it.|
 
   
