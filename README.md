@@ -178,8 +178,6 @@ Once rehearsal is done, play music for arriving congregants:
 | Screens PC | PC 2's name when remote-connected via Splashtop |
 | Green Box | ADJ Link scene that arms the house lights (glows when active) | 
 
-## 5. Phase 3: Live Streaming & Moderation
-
 ---
 
 ### 5.1 Go-Live Sequence (11:10 AM)
@@ -371,3 +369,88 @@ PC 3 - Camera Work for the Revs Talk: *It's a game of Whack-A-Mole*
 |**I/O Error when Streaming**| Check to make sure that Persistent Stream Key is on for Youtube and Facebook on their respective pages. If you've confirmed that they are using the Same stream key, but the stream isn't live, Hit the RED Streaming button in Vmix to stop the stream. Then give it a few minutes and try again. If the same error pops up, restart the Stream PC and try to re-establish stream once you've logged in to it.|
 
   
+## Glossary
+
+### People & Roles
+| Term | Definition |
+|------|------------|
+| **A/V Team Lead** | Sebastian is the person running the booth on Sundays. Owns the SOP, makes final calls, reports incidents. Gives good hugs.|
+| **Audio Engineer** | Michael is the person at the Sound Board. Handles the mix, feedback, and audio troubleshooting. |
+| **PC Operator 1-3** | The person at PC 1-3. |
+| **Danielle** | Stage Manager / Worship Leader. Source of last-minute OOS changes. |
+| **Rev. Richard** | The Reverend. Preaches the talk. |
+| **Misty** | Works on slides during the week. |
+| **Patsi** | Front Office Manager: If you need to know about events hosted at Unity North Atlanta, she's your person.|
+
+### Locations
+| Term | Definition |
+|------|------------|
+| **Back Wall of Booth** | The wall with the power panels, mic charger, and TV remote. |
+| **Desk (Facing Stage)** | The main operator desk with all PCs, tablets, and the Light Board. |
+| **Main Sanctuary Floor** | The worship space where the congregation sits. House light switch is here. |
+| **Back Office** | Downstairs. Houses the TV (must be turned on with the remote), amps, and spare phone tripods. |
+| **Stage Left / Stage Right** | From the **performer's** perspective. Stage Left = audience's right. Stage Right = audience's left. |
+| **Podium** | The speaking position center-stage. |
+
+### Hardware & Controls
+| Term | Definition |
+|------|------------|
+| **Crestron** | The touch-panel that controls the projection system. Two taps: first wakes the screen, second confirms full system. |
+| **Sound Board** | The main audio mixer (M32). Controlled via the **M32 app** on Tablet 1. |
+| **Light Board** | Physical lighting console. Controls house lights via **ADJ Link** app on Tablet 2. |
+| **Master Dimmer** | The main fader on the Light Board. Must be full-up for lights to respond to ADJ Link scenes. |
+| **Green Box** | The ADJ Link scene that arms the house lights. Glows green when active. |
+| **Stream Deck** | The hardware button controller on PC 3. Buttons 1–4 select cameras; top buttons control PnP instances. |
+| **Sony Joystick** | The camera control joystick on PC 3. Buttons 1–4 select which camera you're driving. |
+| **Confidence Monitor** | The screen facing the speaker (not the audience). Shows their notes or lyrics. Viewable via Camera 3. |
+| **Smart Switch #1 / #2** | Panel 2 switches. #1 = Sound Board power. #2 = PC Monitors, Light Board, Camera Controller power. |
+| **Audio Rack Power** | Panel 1, bottom switch. Powers the amps. Must be flipped first to allow warm-up. |
+
+### Software & Systems
+| Term | Definition |
+|------|------------|
+| **vMix** | The production software on PC 1 and PC 3. Handles playback, transitions, streaming, and recording. |
+| **OBS** | Open Broadcaster Software. Opens alongside vMix on PC 3; required for PC 1's output to route into vMix as PC 3's main stream output. |
+| **ADJ Link** | The app on Tablet 2 for controlling the Light Board and house lights. |
+| **M32 App** | The app on Tablet 1 for controlling the Sound Board. Connects via Church Wi-Fi. |
+| **Splashtop** | Remote access software. PC 2 is reachable as "Screens PC" through this. |
+| **SharePoint** | Where local recordings are uploaded after service. Bookmark titled "My Files" on PC 3. |
+| **Network Drive / Network Folder** | Shared file location for transferring slides, lyrics, and thumbnails between PCs. |
+
+### vMix / Production Terms
+| Term | Definition |
+|------|------------|
+| **Live (Program)** | The output the audience actually sees. |
+| **Preview** | The input you're looking at *before* sending it to Live. Lets you peek ahead. |
+| **Fade** | A smooth cross-dissolve transition from one input to another. |
+| **Cut** | An instant, hard switch between inputs. |
+| **Overlay** | A second input layered on top of the Live input. Used to hide/reveal slides without changing what the audience sees. |
+| **PnP (Picture-in-Picture)** | A smaller window inside the main frame. Used for lyrics or announcements alongside a camera shot. |
+| **Input 5** | The vMix input on PC 3 that carries PC 1's output. This is what the livestream audience sees. |
+| **Lower-Third** | A name/title graphic that appears at the bottom of the screen. |
+| **Master Volume** | vMix's overall audio fader. Must be brought up when going Live; must be down during pre-service music (copyright). |
+| **Countdown** | The 5:00 countdown video. The band's only cue to start playing. |
+| **Title Slide / Title Thumbnail** | The opening graphic for the service. Also used at the end. |
+| **Cover Slide** | A general-purpose design slide. Used as filler whenever there's nothing else to show. |
+| **SG-1** | Preconfigured vMix input setting for Unity North Atlanta slide decks. All presentation inputs must use this. |
+| **Persistent Stream Key** | YouTube/Facebook setting that keeps the stream key saved so vMix doesn't lose the connection between sessions. |
+
+### Service Segments
+| Term | Definition |
+|------|------------|
+| **OOS (Order of Service)** | The master document for the day's service. Sent by Danielle via email. Contains lyrics, announcements, talk notes, and talk slides. |
+| **Meditation** | A quiet, reflective segment in the service. Lights dim during it. |
+| **Congregational** | A song the Reverend asks the audience to sing. Gets PnP lyrics. |
+| **Performance** | A guest or solo song. Does NOT get PnP lyrics. |
+| **Run-of-Show** | The sequence of segments and cues for the service. Derived from the OOS. |
+| **"Rav for Unity"** | The outro track that plays during the end-of-service countdown. |
+| **"DO NOT DELETE Music for UNA"** | Private YouTube playlist for pre-service background music. |
+
+### Camera Positions
+| # | Position | Typical Use |
+|---|----------|-------------|
+| 1 | Podium, close-up | Speaker/singer tight shots. |
+| 2 | Down the aisle, mid-to-wide | Wide stage, PnP framing, podium mid-shot. |
+| 3 | Stage Left (audience right), mid-range | Stage Left coverage, audience sweeps, prayer chaplains. |
+| 4 | Stage Right (audience left), mid-range | Band, main performance cam, wide stage. |
+| 5 | vMix output (PC 3) | Confirms vMix playback is on the livestream. |   
